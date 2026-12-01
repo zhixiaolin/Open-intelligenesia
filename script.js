@@ -25,7 +25,7 @@
 
   // Reveal-on-scroll animations
   var revealEls = document.querySelectorAll(
-    ".section-head, .mission-statement, .card, .serve-item, .offer, .timeline-item, .cta-inner"
+    ".section-head, .mission-statement, .card, .serve-item, .offer, .classification-card, .history-prose, .cta-inner"
   );
   revealEls.forEach(function (el) {
     el.classList.add("reveal");
